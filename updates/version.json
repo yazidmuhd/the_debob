@@ -1,9 +1,9 @@
 {
-  "version": "4.4.0",
-  "notes": "Nama baharu: The Debob! Pakngah (soon) kini ada di Parti Hari Jadi.",
+  "version": "4.4.1",
+  "notes": "Tajuk kenangan baharu: Montage Pertama, Kedua, Ketiga dan Keempat.",
   "minApp": "4.2.0",
   "file": "game.bin",
-  "size": 4116087,
-  "sha256": "ceb77cac843f7d7fbfa5a58bd003491bab279e4a72ad33f84fb27f7ab3db0567",
-  "published": "2026-12-05T02:41:33.235Z"
+  "size": 4116257,
+  "sha256": "eaed3460897d9f2d5d82d7f870dd4adfa9b18eaf33375a3b9ef11d17ec0326da",
+  "published": "2026-12-05T05:38:24.449Z"
 }
